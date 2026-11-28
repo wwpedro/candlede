@@ -14,7 +14,7 @@ const FALLBACK_BANNER = {
   title: 'Aromas que\ntransformam momentos.',
   subtitle: 'Descubra a coleção Candlede.',
   imageUrl: '/images/hero.jpg',
-  videoUrl: '/videos/hero.mp4',
+  videoUrl: '/videos/hero_2.mp4',
   buttonText: 'Conhecer produtos',
   buttonLink: '/produtos',
 }
